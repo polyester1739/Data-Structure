@@ -15,10 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\#Core-Implementations\II.排序算法\II.快速排序.c">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="..\#Core-Implementations\II.排序算法\II.归并排序.c">
+    <ClCompile Include="..\#Core-Implementations\IV.树\IV.二叉搜索树.c">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
