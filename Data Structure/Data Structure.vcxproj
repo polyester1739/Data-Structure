@@ -19,7 +19,7 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\#Core-Implementations\IV.树\IV.线段树（链式实现）.c" />
+    <ClCompile Include="..\#Core-Implementations\IV.树\IV.线段树（数组实现）.c" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
