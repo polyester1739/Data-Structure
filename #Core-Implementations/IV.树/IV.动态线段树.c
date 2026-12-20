@@ -246,19 +246,11 @@ bool segmentTreeUpdate(DynamicSegmentTree* tree, int index, int value) {
 }
 
 int _segmentTreeQuery(DynamicSegmentTree* tree, SegmentNode* cur, int queryLow, int queryHigh) {
-	if (cur == NULL) {
-		if (tree->type == TYPE_SUM) {
-			int querySize = queryHigh - queryLow + 1;
-			return querySize * tree->defaultValue;
-		}
-		else {
-			return tree->defaultValue;
-		}
-	}
-	else if (queryLow <= cur->lo && cur->hi <= queryHigh) {
+	if (queryLow <= cur->lo && cur->hi <= queryHigh) {
 		return cur->mergeValue;
 	}
 	else {
+		initChildrenIfNeeded(tree, cur);
 		int mid = cur->lo + (cur->hi - cur->lo) / 2;
 		if (queryHigh <= mid) {
 			return _segmentTreeQuery(tree, cur->left, queryLow, queryHigh);
